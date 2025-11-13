@@ -15,6 +15,7 @@ import { WalletConnectButton } from "@/components/connect-button"
 
 const navLinks = [
   { name: "Home", href: "/" },
+  { name: "Marketplace", href: "/marketplace" },
   { name: "Docs", href: "https://docs.celo.org", external: true },
 ]
 

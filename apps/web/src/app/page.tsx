@@ -40,8 +40,15 @@ export default function Home() {
         <div
           className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16"
         >
-          <Button size="lg" className="px-8 py-3 text-base font-medium">
-            Get Started
+          <Button size="lg" className="px-8 py-3 text-base font-medium" asChild>
+            <Link href="/marketplace">
+              Explore Marketplace
+            </Link>
+          </Button>
+          <Button size="lg" variant="outline" className="px-8 py-3 text-base font-medium" asChild>
+            <Link href="https://docs.celo.org" target="_blank">
+              Learn More
+            </Link>
           </Button>
         </div>
       </div>
